@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Original oversized model (>100 MB, includes Adam optimizer state)
+model_shopee_90plus_streamlit.keras
